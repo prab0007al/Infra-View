@@ -1,0 +1,30 @@
+{
+  "name": "network-device-dashboard",
+  "version": "1.0.0",
+  "description": "A full-stack network device management dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "network",
+    "device",
+    "management",
+    "dashboard",
+    "monitoring"
+  ],
+  "author": "Network Admin",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ping": "^0.4.4",
+    "ws": "^8.13.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
